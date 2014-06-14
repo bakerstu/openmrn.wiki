@@ -100,3 +100,12 @@ There are simple utilities for track packet rendering. These can be used with ap
  - DCC function commands for FN1-FN28.
  - Marklin-Motorola packets for MM1 protocol (80 addresses, speed + light, no direction)
  - Marklin-Motorola packets for MM2 protocol (80 addresses, speed + direction + light, FN1-FN4)
+
+# Applications
+
+The OpenMRN source tree contains a few example applications as a starting point for application developers. These are better documented on the [Applications](Applications) page.
+
+ - `can_usb` acts as a GridConnect adapter via virtual serial port. Runs on MCUs with usb and CAN ports.
+ - `hub` act as a GridConnect network interface, listening on a TCP port and forwarding packets between all clients.
+ - `blink_raw` blinks a LED, and can be used for debugging problems with new or existing ports, including crashes in the OS abstraction layer.
+ - `async_blink` brings up an OpenLCB stack on a virtual or physical CANbus, produces events periodically, and listens to the same events to turn a LED on and off. Demonstrates usage of the OpenMRN stack, CAN interfaces, event producers and consumers.
