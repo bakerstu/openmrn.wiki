@@ -95,6 +95,7 @@ Missing pieces:
 
 There are simple utilities for track packet rendering. These can be used with appropriate hardware drivers for implementing command stations. The application developer needs to add value in train database management, update loop management and packet prioritization, train discovery and throttle proxy functions, and the actual timing-sensitive logic for generating the track signal.
 
+ - DCC short and long addresses
  - DCC speed commands (28 and 128 speed steps)
  - DCC function commands for FN1-FN28.
  - Marklin-Motorola packets for MM1 protocol (80 addresses, speed + light, no direction)
