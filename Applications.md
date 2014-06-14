@@ -28,7 +28,7 @@ The same code compiles and runs under a variety of targets, from linux to all ex
 
 This application runs on MCUs with CAN and USB port and acts as an adapter between them, using GridConnect protocol on a USB virtual serial port, and transmitting all frames to the physical CAN-bus and reverse.
 
-With such an adapter it is possible to connect a computer to an OpenLCB / NMRAnet bus (or any other CANbus, running at the given speed). The computer should be running an application that can talk to a GridConnect-compatible USB adapter and has the appropriate OpenLCB protocol stack. OpenMRN's applications compiled to the host operating systems are an example, but this also allows [http://jmri.org](JMRI) to connect to a physical CAN-bus (choose connection mode "CAN via GridConnect adapter").
+With such an adapter it is possible to connect a computer to an OpenLCB / NMRAnet bus (or any other CANbus, running at the given speed). The computer should be running an application that can talk to a GridConnect-compatible USB adapter and has the appropriate OpenLCB protocol stack. OpenMRN's applications compiled to the host operating systems are an example, but this also allows [JMRI](http://jmri.org) to connect to a physical CAN-bus (choose connection mode "CAN via GridConnect adapter").
 
 ## hub
 
