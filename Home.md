@@ -2,7 +2,7 @@ Welcome to the OpenMRN wiki!
 
 # Overview
 
-OpenMRN is a portable library implementing a protocol stack for model railroads. It follows the standards in development at [OpenLCB](www.openlcb.org), which have been adopted by the [NMRA](www.nmra.org) (National Model Railroad Association) under the name of NMRAnet. As transport layer this protocol stack currently uses CAN-bus and TCP/IP.
+OpenMRN is a portable library implementing a protocol stack for model railroads. It follows the standards in development at [OpenLCB](http://www.openlcb.org), which have been adopted by the [NMRA](http://www.nmra.org) (National Model Railroad Association) under the name of NMRAnet. As transport layer this protocol stack currently uses CAN-bus and TCP/IP.
 
 The OpenMRN source tree also provides a set of example ports and a couple of simple applications. The intention is that hardware and application developers use OpenMRN as a basic stack, and link their application-specific logic together with it to create their production software or firmware.
 
