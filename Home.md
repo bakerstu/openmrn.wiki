@@ -42,6 +42,6 @@ The FreeRTOS port is hardware-specific, and currently works on the following har
 
 The OpenMRN stack in its current form for a simple node should fit comfortably into microcontrollers with 128 kbytes of flash and 20 kbytes of ram. Under these limits one might need moderate to significant effort in optimizing the compiling and linking process, removing features (for flash space savings), or optimizing the threading usage and runtime buffers (for RAM savings). The smallest MCU that has ever run OpenMRN had 32kB of flash and 8 kB of RAM, but these specs did not fit a standards-compliant stack anymore.
 
-More complex tasks (e.g. a command station) might need more code and data space.
+More complex tasks (e.g. a command station) might need more code and data space. For development we also recommend more RAM and flash (for debugging features and to allow not caring for compiler and linker optimizations at initial stages).
 
 No-one has ever tried to port OpenMRN to 16 or 8-bit MCUs.
