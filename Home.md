@@ -48,7 +48,7 @@ No-one has ever tried to port OpenMRN to 16 or 8-bit MCUs.
 
 # Status and Features
 
-### The OS abstraction layer supports
+### OS abstraction layer
 
  - thread creation
  - mutexes (recursive and non-recursive) including __malloc_lock
