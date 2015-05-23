@@ -12,7 +12,7 @@ OpenMRN is multi-threaded and uses a combination of collaborative and preemptive
 
 # License
 
-OpenMRN is open-sourced under a very liberal XXX-style license. This allows you to use OpenMRN in a commercial application, including making changes to it and linking together with other (including proprietary) code under different licenses to form a final product. For details about licensing, please see the LICENSE file and the header comments available in every source file.
+OpenMRN is open-sourced under a very liberal 2-clause BSD license. This allows you to use OpenMRN in a commercial application, including making changes to it and linking together with other (including proprietary) code under different licenses to form a final product. For details about licensing, please see the LICENSE.txt file and the header comments available in every source file.
 
 # Ports
 
